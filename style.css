@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  background: linear-gradient(to right, #0681e6, #0b8bed);
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.navbar .menu a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar .menu a:hover {
+  text-decoration: underline;
+}
+
+/* ====== HERO ====== */
+.hero {
+  background: url("logobrand.png") center/cover no-repeat; /* ganti bg.jpg dengan file gambar kamu */
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.hero {
+  height: 300px;       /* tinggi lebih fix */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end
+}
+ 
+.hero h2 {
+  font-size: 28px;
+  font-weight: 700;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* ====== Container Tombol ====== */
+.container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.container a {
+  display: inline-block;
+  margin: 10px;
+  padding: 14px 28px;
+  background: #333;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.container a:hover {
+  background: #4CAF50;
+}
